@@ -23,7 +23,7 @@ int main(int argc, char const** argv) {
 
 Including the numerical size arguments is actually optional. By default, **Pb** creates project windows at 1920 x 1080.
 
-This code Will create a default 1920 x 1080 project window
+This code will create a default 1920 x 1080 project window
 
 ```
 int main(int argc, char const** argv) {
