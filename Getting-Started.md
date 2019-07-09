@@ -40,4 +40,11 @@ You can use [Git BASH](https://gitforwindows.org/) to execute the shell script. 
 
 ### Creating your 1st Pb Project
 Navigate within the ProtoCreator directory. It's relative path to the external Protobyte project directory:
+
 ```/Protobyte/ProtoCreator```
+
+The simplest way to create a new project is to type:
+
+```./*.sh```
+
+This will create a new project named according to the current date and time. Your new project directory should also open up.
