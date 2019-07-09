@@ -91,7 +91,8 @@ Within init() add:
 	s.setSpecularMaterial({ 1, 1, 1 });
 	s.setShininess(50);
 	for (int i = 0; i < starCount; i++) {
-		starLocs.push_back(Vec(random(-getWidth()/2, getWidth()/2), random(-getHeight()/2, getHeight()/2), random(-500, -100)));
+		starLocs.push_back(Vec(random(-getWidth()/2, getWidth()/2), 
+                    random(-getHeight()/2, getHeight()/2), random(-500, -100)));
 	}
 
 ```
