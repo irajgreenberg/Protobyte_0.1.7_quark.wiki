@@ -12,11 +12,22 @@ The following files coordinate most of the setup of **Pb**, usually quietly in t
 * _ProtoPlasm.cpp_
 * _ProtoBaseApp.cpp_
 
-**ProtoMain** is the ignition key for **Pb** and works autonomously. The only reason to touch ProtoMain is to set the size of your canvas (there is another more direct way as well.)
+**ProtoMain** is the ignition key for **Pb** and works autonomously. The only reason to touch ProtoMain is to set the size of your canvas.
 
 ```
 int main(int argc, char const** argv) {
   new ijg::ProtoPlasm (2500, 1268, "ProtoController", new ProtoController());
+  return EXIT_SUCCESS;
+}
+```
+
+Including the numerical size arguments is actually optional. By default, **Pb** creates project windows at 1920 x 1080.
+
+This code Will create a default 1920 x 1080 project window
+
+```
+int main(int argc, char const** argv) {
+  new ijg::ProtoPlasm ("ProtoController", new ProtoController());
   return EXIT_SUCCESS;
 }
 ```
