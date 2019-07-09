@@ -1,6 +1,6 @@
 ## Thanks for your interest in Protobyte ('**Pb**').
 
-**Pb** is a C++ creative coding library, very much in the tradition of the great [Processing](https://processing.org/) and [openFrameworks](https://openframeworks.cc/) projects. Unlike these other projects, **Pb** was not developed to be publicly released, but instead emerged out of my own idiosyncratic creative mucking. Some people on Facebook wanted to learn more about **Pb**, and even try it; so I thought it was high time to at least give a quick-start intro. I strongly recommend you read this entire document prior to attempting to work with **Pb** (you've been warned.)
+**Pb** is a C++ creative coding library, very much in the tradition of the great [Processing](https://processing.org/) and [openFrameworks](https://openframeworks.cc/) projects. Unlike these other projects, **Pb** was not developed to be publicly released, but instead emerged out of my own idiosyncratic creative mucking. Some people on Facebook wanted to learn more about **Pb**, and to even try it; so I thought it was high time to at least give a quick-start intro. I strongly recommend you read this entire document prior to attempting to work with **Pb** (you've been warned.)
 
 ### Platform and IDE
 At present, **Pb** runs on Windows 10+, in the Microsoft Visual Studio development environment. In theory, **Pb** should be able to run on OSX and Linux and in any IDE that supports C++. 
