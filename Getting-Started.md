@@ -9,7 +9,7 @@ At present, **Pb** runs on Windows 10+, in the Microsoft Visual Studio 2019, ver
 The following files coordinate most of the setup of **Pb**, usually quietly in the background:
 
 * _ProtoMain.cpp_
-* _ProtoPlasma.cpp_
+* _ProtoPlasm.cpp_
 * _ProtoBaseApp_
 
 **ProtoMain** is the ignition key for **Pb** and works autonomously. The only reason to touch ProtoMain is to set the size of your canvas (there is another more direct way as well.)
