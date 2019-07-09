@@ -63,7 +63,8 @@ Though **Pb**'s blank canvas is a thing of beauty, I imagine you'd like to do mo
 
 Next is the eponymous "Hello World" program, **in Pb** style:
 
-In ProtoController.h within the class declaration, add:
+
+**ProtoController.h** within the class declaration, add:
 
 ```Sphere s;```
 
@@ -72,7 +73,8 @@ In ProtoController.h within the class declaration, add:
 ```std::vector<Vec> starLocs;```
 
 
-ProtoController.cpp:
+
+**ProtoController.cpp:**
 
 Within init() add:
 
@@ -96,7 +98,8 @@ Within init() add:
 	
 `for (int i = 0; i < starCount; i++) {`
 		
-`starLocs.push_back(Vec(random(-getWidth()/2, getWidth()/2), random(-getHeight()/2, getHeight()/2), random(-500, -100)));`
+`starLocs.push_back(Vec(random(-getWidth()/2, getWidth()/2), 
+                        random(-getHeight()/2, getHeight()/2), random(-500, -100)));`
 	
 `}`
 
