@@ -106,8 +106,10 @@ Within init() add:
 
 within display():
 `
-        background(0);
-	noStroke();
+        
+background(0);
+	
+noStroke();
 	
         for (int i = 0; i < starCount; i++) {
 		fill(random(1));
