@@ -3,7 +3,7 @@
 **Pb** is a C++ creative coding library, very much in the tradition of the great [Processing](https://processing.org/) and [openFrameworks](https://openframeworks.cc/) projects. Unlike these other projects, **Pb** was not developed to be publicly released, but instead emerged out of my own idiosyncratic creative mucking. Some people on Facebook wanted to learn more about **Pb**, and to even try it; so I thought it was high time to at least give a quick start intro. I strongly recommend you read this entire document prior to attempting to work with **Pb** (_you've been warned_.)
 
 ### Platform and IDE
-At present, **Pb** runs on Windows 10+, in the Microsoft Visual Studio development environment. In theory, **Pb** should be able to run on OSX and Linux and in any IDE that supports C++. 
+At present, **Pb** runs on Windows 10+, in the Microsoft Visual Studio 2019, version 16.1.5. In theory, **Pb** should be able to run on OSX and Linux and in any IDE that supports C++. 
 
 ### How it works:
 The following files coordinate most of the setup of **Pb**, usually quietly in the background:
@@ -47,4 +47,10 @@ The simplest way to create a new project is to type:
 
 ```./*.sh```
 
-This will create a new project named according to the current date and time. Your new project directory should also open up.
+This will create a new project named according to the current date and time, (e.g. sketch_20190708223909). Your new project directory should also open up.
+
+A better approach is to name your project at creation:
+
+```./*.sh MyFirstProject```
+
+Assuming you've installed Visual Studio, you should be able to simply double click the **.vcxproj** file in the project directory. This will load your project in Visual Studio. Please note, you'll need to have C++ language support installed in Visual Studio; if you don't it should load automatically, with a prompt.
