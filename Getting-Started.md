@@ -10,7 +10,7 @@ The following files coordinate most of the setup of **Pb**, usually quietly in t
 
 * _ProtoMain.cpp_
 * _ProtoPlasm.cpp_
-* _ProtoBaseApp_
+* _ProtoBaseApp.cpp_
 
 **ProtoMain** is the ignition key for **Pb** and works autonomously. The only reason to touch ProtoMain is to set the size of your canvas (there is another more direct way as well.)
 
