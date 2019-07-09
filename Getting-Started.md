@@ -55,5 +55,6 @@ A better approach is to name your project at creation:
 
 Assuming you've installed Visual Studio, you should be able to simply double click the **.vcxproj** file in the project directory. This will load your project in Visual Studio. Please note, you'll need to have C++ language support installed in Visual Studio; if you don't, it should load automatically.
 
-You should now be able to click the green arrow (_Local Windows Debugger_) and  have you project build and run.
+You should now be able to click the green arrow (_Local Windows Debugger_) and have your project build and run.
+
 **Congratulations on running your 1st Pb project!**
