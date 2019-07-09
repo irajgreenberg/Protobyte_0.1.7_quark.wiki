@@ -59,4 +59,14 @@ You should now be able to click the green arrow (_Local Windows Debugger_) and h
 
 **Congratulations on running your 1st Pb project!**
 
-Though Pb's blank canvas is a thing of beauty, I imagine you'd like to do more. ProtoController.h and ProtoController.cpp are where you'll add your code to get started creating. In the great tradition of Processing and openFrameworks, Pb automatically includes functions to ```init()``` (initialize), ```run()``` and ```display()```. These functions will always execute in this order, with ```run``` and ```display``` by default running approx 60 f.p.s. 
+Though **Pb**'s blank canvas is a thing of beauty, I imagine you'd like to do more. ProtoController.h and ProtoController.cpp are where you'll add your code to get started creating. In the great tradition of Processing and openFrameworks, **Pb** automatically includes functions to ```init()``` (initialize), ```run()``` and ```display()```. These functions will always execute in this order, with ```run``` and ```display``` by default running approx 60 f.p.s. Mouse, key and window events are are also automatically captured, using the provided functions.
+
+Next is the eponymous "Hello World" program, **in Pb** style:
+
+in ProtoController.h add:
+
+```Sphere s;
+int starCount{ 2000 };
+std::vector<Vec> starLocs;```
+
+within the class declaration
