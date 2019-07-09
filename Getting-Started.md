@@ -31,7 +31,7 @@ Each new **Pb** project also includes the files:
 
 These files are created from templates, with just enough included boilerplate code for your project to compile and run. Shortly, we'll review a simple example using these files.
 
-In addition to the files discussed, you may also add new classes to your **Pb** projects. If they're really useful, please send them my way for consideration into the core library.
+In addition to the files discussed, you may also add new classes to your **Pb** projects. If they're really useful, please send them my way for consideration of inclusion in the core library.
 
 ### Pb Projects
 **Pb** has library dependencies and linking requirements. These are all handled behind the scenes for you, assuming you work with the provided templated project. In addition, a project **ProtoCreator.sh** script is included with **Pb**. It is most highly recommended that you use the provided script to create your projects, or who knows what the hell will happen. Though the entire Protobyte library may be installed anywhere on your computer, the internal directory/file structure must remain intact
@@ -58,3 +58,5 @@ Assuming you've installed Visual Studio, you should be able to simply double cli
 You should now be able to click the green arrow (_Local Windows Debugger_) and have your project build and run.
 
 **Congratulations on running your 1st Pb project!**
+
+Though Pb's blank canvas is a thing of beauty, I imagine you'd like to do more. ProtoController.h and ProtoController.cpp are where you'll add your code to get started creating. In the great tradition of Processing and openFrameworks, Pb automatically includes functions to ```init()``` (initialize), ```run()``` and ```display()```. These functions will always execute in this order, with ```run``` and ```display``` by default running approx 60 f.p.s. 
