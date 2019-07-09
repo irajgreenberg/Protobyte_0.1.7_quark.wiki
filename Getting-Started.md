@@ -36,7 +36,7 @@ In addition to the files discussed, you may also add new classes to your **Pb** 
 ### Pb Projects
 **Pb** has library dependencies and linking requirements. These are all handled behind the scenes for you, assuming you work with the provided templated project. In addition, a project **ProtoCreator.sh** script is included with **Pb**. It is most highly recommended that you use the provided script to create your projects, or who knows what the hell will happen. Though the entire Protobyte library may be installed anywhere on your computer, the internal directory/file structure must remain intact
 
-You can use [Git BASH](https://gitforwindows.org/) to execute the shell script. Git BASH is a BASH emulator for Windows. For a more comprehensive [Linux BASH shell in Windows](https://docs.microsoft.com/en-us/windows/wsl/install-win10). 
+You can use [Git BASH](https://gitforwindows.org/) to execute the shell script. Git BASH is a BASH emulator for Windows. For something more comprehensive [Linux BASH shell in Windows](https://docs.microsoft.com/en-us/windows/wsl/install-win10). 
 
 ### Creating your 1st Pb Project
 Navigate within the ProtoCreator directory. It's relative path to the external Protobyte project directory:
