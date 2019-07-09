@@ -65,8 +65,8 @@ Next is the eponymous "Hello World" program, **in Pb** style:
 
 in ProtoController.h add:
 
-```Sphere s;
-int starCount{ 2000 };
-std::vector<Vec> starLocs;```
+```Sphere s;```
+```int starCount{ 2000 };```
+```std::vector<Vec> starLocs;```
 
 within the class declaration
