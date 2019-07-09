@@ -106,7 +106,7 @@ Within init() add:
 
 within display():
 
-        ```
+```
         background(0);
         noStroke();
 	for (int i = 0; i < starCount; i++) {
