@@ -104,3 +104,19 @@ Within init() add:
 `}`
 
 
+within display():
+`
+background(0);
+	noStroke();
+	for (int i = 0; i < starCount; i++) {
+		fill(random(1));
+		rect(starLocs.at(i).x, starLocs.at(i).y, starLocs.at(i).z, 2, 2);
+	}
+
+	scale(300);
+	rotate(radians(15), Vec(0, 0, 1)),
+	rotate(radians(getFrameCount()*.2), Vec(0, .875, 0)), 
+	s.display();
+`
+
+
