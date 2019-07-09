@@ -34,7 +34,7 @@ int main(int argc, char const** argv) {
 
 **ProtoPlasm** manages **Pb** integration with [GLFW](https://www.glfw.org/) and [GLEW](http://glew.sourceforge.net/). GLFW is a cross-platform windowing library. GLEW loads required [OpenGL](https://www.opengl.org/) extensions, not included in Windows. OpenGL is a cross-platform, decently high performance graphics library. You shouldn't need to mess with ProtoPlasm, but if you do, **Pb** may abruptly stop working .
 
-**ProtoBaseApp** handles most of the heavy lifting enabling **Pb** to be relatively easy to work in. Similarly to ProtoPlasm, ProtoBaseApp does not need to be touched and doing so can cause immediate pain. That said, the most direct way to expand **Pb** is through ProtoBaseApp.
+**ProtoBaseApp** handles most of the heavy lifting enabling **Pb** to be relatively easy to work in. Similarly to ProtoPlasm, ProtoBaseApp does not need to be touched and doing so can cause immediate pain. That said, the most direct way to expand **Pb** is through ProtoBaseApp. Kidding aside, ProtoBaseApp is where much of future development will occur. If this sort of thing sounds fun to you, please get in touch.
 
 Each new **Pb** project also includes the files:
 * ProtoController.h
@@ -42,7 +42,7 @@ Each new **Pb** project also includes the files:
 
 These files are created from templates, with just enough included boilerplate code for your project to compile and run. Shortly, we'll review a simple example using these files.
 
-In addition to the files discussed, you may also add new classes to your **Pb** projects. If they're really useful, please send them my way for consideration of inclusion in the core library.
+In addition to the files discussed, you may also add functions and new classes to your **Pb** projects. If they're really useful, please send them my way for consideration of inclusion in the core library.
 
 ### Pb Projects
 **Pb** has library dependencies and linking requirements. These are all handled behind the scenes for you, assuming you work with the provided templated project. In addition, a project **ProtoCreator.sh** script is included with **Pb**. It is most highly recommended that you use the provided script to create your projects, or who knows what the hell will happen. Though the entire Protobyte library may be installed anywhere on your computer, the internal directory/file structure must remain intact
