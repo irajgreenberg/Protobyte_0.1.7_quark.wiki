@@ -39,7 +39,7 @@ In addition to the files discussed, you may also add new classes to your **Pb** 
 You can use [Git BASH](https://gitforwindows.org/) to execute the shell script. Git BASH is a BASH emulator for Windows. For something more comprehensive [Linux BASH shell in Windows](https://docs.microsoft.com/en-us/windows/wsl/install-win10). 
 
 ### Creating your 1st Pb Project
-Navigate within the ProtoCreator directory. It's relative path to the external Protobyte project directory:
+Navigate within the ProtoCreator directory. It's relative path to the external Protobyte_0.1.7_quark project directory:
 
 ```/Protobyte/ProtoCreator```
 
