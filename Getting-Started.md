@@ -106,9 +106,10 @@ Within init() add:
 
 within display():
 `
-background(0);
+        background(0);
 	noStroke();
-	for (int i = 0; i < starCount; i++) {
+	
+        for (int i = 0; i < starCount; i++) {
 		fill(random(1));
 		rect(starLocs.at(i).x, starLocs.at(i).y, starLocs.at(i).z, 2, 2);
 	}
