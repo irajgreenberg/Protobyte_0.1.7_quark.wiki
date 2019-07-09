@@ -77,17 +77,27 @@ ProtoController.cpp:
 Within init() add:
 
 `setLight(0, Vec3(0, 0, 100), { 1, .85, .85 });`
-	`setLight(1, Vec3(-200, 200, 100), { 1, .5, .1 });`
-	`s = Sphere(36, 24, Col4(0), "corroded_red.jpg");`
-	`s.setDiffuseMaterial({ 1, 1, 1 });`
-	`s.setAmbientMaterial(.25);`
-	`s.createBumpMap("corroded_red.jpg");`
-	`s.setTextureScale({ .5, .5 });`
+	
+`setLight(1, Vec3(-200, 200, 100), { 1, .5, .1 });`
+	
+`s = Sphere(36, 24, Col4(0), "corroded_red.jpg");`
+	
+`s.setDiffuseMaterial({ 1, 1, 1 });`
+	
+`s.setAmbientMaterial(.25);`
+	
+`s.createBumpMap("corroded_red.jpg");`
+	
+`s.setTextureScale({ .5, .5 });`
 
-	`s.setSpecularMaterial({ 1, 1, 1 });`
-	`s.setShininess(50);`
-	`for (int i = 0; i < starCount; i++) {`
-		`starLocs.push_back(Vec(random(-getWidth()/2, getWidth()/2), random(-getHeight()/2, getHeight()/2), random(-500, -100)));`
-	`}`
+`s.setSpecularMaterial({ 1, 1, 1 });`
+	
+`s.setShininess(50);`
+	
+`for (int i = 0; i < starCount; i++) {`
+		
+`starLocs.push_back(Vec(random(-getWidth()/2, getWidth()/2), random(-getHeight()/2, getHeight()/2), random(-500, -100)));`
+	
+`}`
 
 
