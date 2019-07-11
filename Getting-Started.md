@@ -112,17 +112,18 @@ Within init() add:
 within display():
 
 ```
-        background(0);
-        noStroke();
+	background(0);
 	for (int i = 0; i < starCount; i++) {
-		fill(random(1));
-		rect(starLocs.at(i).x, starLocs.at(i).y, starLocs.at(i).z, 2, 2);
+		strokeWeight(random(1, 5));
+		stroke(random(1));
+		point(starLocs.at(i).x, starLocs.at(i).y, starLocs.at(i).z);
 	}
 
 	scale(300);
 	rotate(radians(15), Vec(0, 0, 1)),
 	rotate(radians(getFrameCount()*.2), Vec(0, .875, 0)), 
 	s.display();
+
 ```
 
 
